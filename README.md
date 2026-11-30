@@ -46,7 +46,7 @@ or on a robot. See [the implementation checkpoint](docs/COMPASS_COMPLETION.md).
 
 ## 📢 News
 
-- **2026-11-23** — Version 2 of the preprint was posted on Preprints.org (not peer reviewed): [doi:10.20944/preprints202610.0120.v2](https://doi.org/10.20944/preprints202610.0120.v2). Version 1 remains available at [doi:10.20944/preprints202610.0120.v1](https://doi.org/10.20944/preprints202610.0120.v1).
+- **2026-11-20** — Version 2 of the preprint was posted on Preprints.org (not peer reviewed): [doi:10.20944/preprints202610.0120.v2](https://doi.org/10.20944/preprints202610.0120.v2). Version 1 remains available at [doi:10.20944/preprints202610.0120.v1](https://doi.org/10.20944/preprints202610.0120.v1).
 - **2026-10** — Preprint posted on Preprints.org (version 1, not peer
   reviewed): [doi:10.20944/preprints202610.0120.v1](https://doi.org/10.20944/preprints202610.0120.v1).
 - **2026-09** — English manuscript and offline observer results corrected after
